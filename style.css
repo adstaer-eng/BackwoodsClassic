@@ -1,0 +1,2 @@
+*{box-sizing:border-box}body{margin:0;background:#071620;display:grid;place-items:center;height:100dvh;overflow:hidden}canvas{width:min(100vw,177.7778dvh);height:auto;display:block;touch-action:none;user-select:none;image-rendering:pixelated;cursor:crosshair}
+
